@@ -1,0 +1,49 @@
+<h1>Profil Saya</h1>
+<p class="sub">Kelola informasi profil dan keamanan akun Anda</p>
+<div class="msg ok" id="tersimpan">Perubahan profil berhasil disimpan.</div>
+<div class="msg" id="kosong">Nama wajib diisi dan pilihan harus valid.</div>
+<div class="msg" id="email">Format email tidak valid.</div>
+<div class="msg" id="telp">No. telepon hanya boleh berisi angka, spasi, + atau -.</div>
+<div class="msg" id="dipakai">Email sudah dipakai akun lain.</div>
+
+<div class="dua-kolom profil">
+  <form class="kartu" method="post" action="prosesProfil.php">
+    <h2>Informasi Profil</h2>
+    <div class="profil-isi">
+      <div class="foto">👤</div>
+      <div class="kolom">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" value="{{nama}}" required>
+        <label for="username-isi">Username</label>
+        <input type="text" id="username-isi" value="{{username}}" readonly>
+        <label for="email-isi">Email</label>
+        <input type="email" id="email-isi" name="email" value="{{email}}" required>
+        <label for="telp-isi">No. Tlpon</label>
+        <input type="text" id="telp-isi" name="no_telepon" value="{{telp}}" required>
+        <label for="alamat">Alamat Lengkap</label>
+        <textarea id="alamat" name="alamat" rows="3" required>{{alamat}}</textarea>
+        <div class="kanan"><button class="tb-b" type="submit">Simpan Perubahan</button></div>
+      </div>
+    </div>
+  </form>
+
+  <div class="kartu aman">
+    <h2>Keamanan Akun</h2>
+    <p class="sub">Kelola password dan keamanan akun Anda</p>
+    <div class="butir"><span class="ik2">🔒</span><div><b>Ubah Password</b><p>Untuk menjaga keamanan akun, disarankan untuk mengubah password secara berkala</p><span class="chip">Ubah Password</span></div><i>›</i></div>
+    <div class="butir"><span class="ik2">🛡</span><div><b>Verifikasi Dua Langkah</b><p>Tambahkan lapisan keamanan ekstra pada akun Anda</p></div><span class="chip merah">Nonaktifkan</span></div>
+    <div class="butir"><span class="ik2">📋</span><div><b>Perangkat Terdaftar</b><p>Kelola perangkat yang memiliki akses ke akun Anda</p></div><i>›</i></div>
+  </div>
+</div>
+
+<div class="kartu info">
+  <h2>Informasi Akun</h2>
+  <div class="tiga">
+    <div><small>ID Pelanggan</small><b class="biru">{{id_pelanggan}}</b></div>
+    <div><small>Status Akun</small><b><span class="aktif-chip">Aktif</span></b></div>
+    <div><small>Total Pesanan</small><b>0 Pesanan</b></div>
+    <div><small>Role</small><b>{{role}}</b></div>
+    <div><small>Terakhir Login</small><b>{{login_terakhir}}</b></div>
+    <div><small>Total Pengeluaran</small><b>Rp 0</b></div>
+  </div>
+</div>

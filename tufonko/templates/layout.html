@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{judul}} - TUFON.COM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body class="panel">
+<aside class="side">
+  <div class="akun">
+    <span class="ava">👤</span>
+    <div><b>{{nama}}</b><small>Pelanggan <i class="online">Online</i></small></div>
+  </div>
+  <nav class="menu">
+    <a href="beranda.php"><span>🌐</span>Kembali ke Beranda</a>
+    <a class="{{on_dashboard}}" href="dashboard.php"><span>🏠</span>Dashboard</a>
+    <a class="{{on_pesanan}}" href="pesanan.php"><span>🛒</span>Pesanan Saya</a>
+    <a class="{{on_profil}}" href="profil.php"><span>👤</span>Profile</a>
+    <a href="prosesLogout.php"><span>🚪</span>Log Out</a>
+  </nav>
+</aside>
+<div class="utama">
+  <div class="atas">
+    <span class="burger">☰</span>
+    <a class="kembali" href="beranda.php">← Kembali ke Beranda</a>
+    <input class="cari" type="text" placeholder="Search Users, Orders, Reports" readonly>
+    <span class="ikon">🌙</span>
+    <span class="userdd">{{depan}} ▾</span>
+  </div>
+  <main class="isi">
+{{isi}}
+  </main>
+  <footer class="footbar">Copyright © 2026 Tufon.com. All rights reserved</footer>
+</div>
+</body>
+</html>

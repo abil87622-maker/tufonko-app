@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar - TUFON.COM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main class="authwrap">
+  <div class="auth lebar">
+    <a class="home" href="login.html">Kembali</a>
+    <h1>Buat Akun</h1>
+    <div class="sub">TUFON.COM</div>
+    <form method="post" action="prosesRegister.php">
+      <div class="msg" id="kosong">Semua kolom bertanda wajib harus diisi.</div>
+      <div class="msg" id="email">Format email tidak valid.</div>
+      <div class="msg" id="username-salah">Username hanya boleh huruf dan angka (tanpa simbol atau spasi), 4-20 karakter.</div>
+      <div class="msg" id="username-dipakai">Username sudah dipakai, silakan pilih yang lain.</div>
+      <div class="msg" id="telp">No. telepon hanya boleh berisi angka, spasi, + atau -.</div>
+      <div class="msg" id="pendek">Password minimal 6 karakter.</div>
+      <div class="msg" id="beda">Konfirmasi password tidak sama.</div>
+      <div class="msg" id="dipakai">Email sudah terdaftar.</div>
+      <div class="f"><label for="nama">Nama Lengkap</label><input type="text" id="nama" name="nama" required></div>
+      <div class="f"><label for="username-isi">Username</label><input type="text" id="username-isi" name="username" placeholder="huruf dan angka saja" pattern="[A-Za-z0-9]{4,20}" title="Hanya huruf dan angka, 4-20 karakter" minlength="4" maxlength="20" autocomplete="username" required></div>
+      <div class="f"><label for="email-isi">Email</label><input type="email" id="email-isi" name="email" placeholder="nama@contoh.com" required></div>
+      <div class="f"><label for="telp-isi">No. Telepon</label><input type="text" id="telp-isi" name="no_telepon" placeholder="08xxxxxxxxxx" required></div>
+      <div class="f"><label for="alamat">Alamat Lengkap</label><textarea id="alamat" name="alamat" rows="2" required></textarea></div>
+      <div class="f"><label for="password">Password</label><input type="password" id="password" name="password" minlength="6" required></div>
+      <div class="f"><label for="konfirmasi">Konfirmasi Password</label><input type="password" id="konfirmasi" name="konfirmasi" required></div>
+      <button class="big" type="submit">DAFTAR</button>
+    </form>
+    <div class="atau">ATAU</div>
+    <a class="big" href="login.html">LOGIN</a>
+  </div>
+</main>
+<footer class="footbar">Copyright © 2026 Tufon.com. All rights reserved</footer>
+<script>
+// Simbol dan spasi langsung dihapus saat mengetik atau paste di kolom username
+document.getElementById('username-isi').addEventListener('input', function () {
+  this.value = this.value.replace(/[^A-Za-z0-9]/g, '');
+});
+</script>
+</body>
+</html>

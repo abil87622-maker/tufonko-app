@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard - TUFON.COM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="panel">
+<aside class="side">
+  <div class="akun">
+    <span class="ava">👤</span>
+    <div><b></b><small>Pelanggan <i class="online">Online</i></small></div>
+  </div>
+  <nav class="menu">
+    <a class="m-dashboard" href="#dashboard"><span>🏠</span>Dashboard</a>
+    <a class="m-pesanan" href="#pesanan"><span>🛒</span>Pesanan Saya</a>
+    <a class="m-profil" href="#profil"><span>👤</span>Profile</a>
+    <a href="index.html"><span>🌐</span>Halaman Awal</a>
+    <a href="login.html"><span>🚪</span>Log Out</a>
+  </nav>
+</aside>
+<div class="utama">
+  <div class="atas">
+    <span class="burger">☰</span>
+    <a class="kembali" href="index.html">← Halaman Awal</a>
+    <input class="cari" type="text" placeholder="Search Users, Orders, Reports" readonly>
+    <span class="ikon">🌙</span>
+    <span class="userdd">Pelanggan ▾</span>
+  </div>
+
+  <main class="isi">
+
+    <section class="halaman" id="dashboard">
+      <div class="judul">
+        <div>
+          <h1>Selamat datang! 👋</h1>
+          <p class="sub">Kelola pesanan dan informasi akun Anda dengan mudah.</p>
+        </div>
+        <div class="aksi"><span class="tb-o">⬇ Export</span><span class="tb-b">Create Report</span></div>
+      </div>
+
+      <div class="stats4">
+        <div class="kartu kstat"><span class="ik i1">🛍</span><div><h3>Total Pesanan</h3><b>0</b><small>Semua Pesanan Anda</small></div></div>
+        <div class="kartu kstat"><span class="ik i2">✔</span><div><h3>Pesanan Selesai</h3><b>0</b><small>Selesai Dikerjakan</small></div></div>
+        <div class="kartu kstat"><span class="ik i3">🕒</span><div><h3>Sedang Dikerjakan</h3><b>0</b><small>Dalam Proses Pengerjaan</small></div></div>
+        <div class="kartu kstat"><span class="ik i4">📄</span><div><h3>Dibatalkan</h3><b>0</b><small>Pesanan Dibatalkan</small></div></div>
+      </div>
+
+      <div class="dua-kolom">
+        <div class="kartu">
+          <div class="kepala"><h2>Pesanan Terbaru</h2><a class="tautan" href="#pesanan">Lihat Semua</a></div>
+          <p class="kosong">Belum ada pesanan.</p>
+        </div>
+        <div class="kartu">
+          <div class="kepala"><h2>Status Pesanan</h2><span class="tautan">Lihat Detail</span></div>
+          <div class="donut"><div><b>0</b><small>Total Pesanan</small></div></div>
+          <ul class="legenda">
+            <li><i class="d1"></i>Sedang Dikerjakan<b>0</b></li>
+            <li><i class="d2"></i>Selesai<b>0</b></li>
+            <li><i class="d3"></i>Dibatalkan<b>0</b></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="kartu kenapa">
+        <h2>Kenapa Memilih Tufon. Com?</h2>
+        <div class="empat">
+          <div><span>🏠</span><p><b>Tukang Tepercaya</b>Tukang berpengalaman dan terverifikasi</p></div>
+          <div><span>🏷</span><p><b>Harga Transparan</b>Tidak ada biaya tersembunyi, harga jelas sejak awal</p></div>
+          <div><span>🎧</span><p><b>Layanan 24/7</b>Tim kami siap membantu kapan saja</p></div>
+          <div><span>👍</span><p><b>Garansi Pekerjaan</b>Kami memberikan garansi untuk setiap pekerjaan</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="halaman" id="pesanan">
+      <div class="judul">
+        <div>
+          <h1>Pesanan Saya</h1>
+          <p class="sub">Daftar semua pesanan yang telah Anda buat</p>
+        </div>
+        <div class="aksi"><span class="tb-b">🛒 Buat Pesanan Baru</span></div>
+      </div>
+
+      <div class="stats4">
+        <div class="kartu kstat"><span class="ik i1">📋</span><div><h3>Semua Pesanan</h3><b>0</b><small>Total Pesanan</small></div></div>
+        <div class="kartu kstat"><span class="ik i3">🕒</span><div><h3>Sedang Dikerjakan</h3><b>0</b><small>Dalam Proses</small></div></div>
+        <div class="kartu kstat"><span class="ik i2">✔</span><div><h3>Selesai</h3><b>0</b><small>Telah Selesai</small></div></div>
+        <div class="kartu kstat"><span class="ik i5">✖</span><div><h3>Dibatalkan</h3><b>0</b><small>Dibatalkan</small></div></div>
+      </div>
+
+      <div class="kartu">
+        <div class="filter">
+          <input class="cari2" type="text" placeholder="Cari pesanan, layanan atau alamat" readonly>
+          <span class="tb-b bulat">🔍</span>
+          <span class="pilih">Semua Status ⌃</span>
+          <span class="pilih">Semua Tanggal ⌃</span>
+          <span class="pilih">Filter ⌃</span>
+        </div>
+        <div class="gulir">
+          <table>
+            <thead><tr><th>Pesanan</th><th>Layanan</th><th>Tanggal Pesan</th><th>Total</th><th>Status</th><th>Aksi</th></tr></thead>
+            <tbody><tr><td colspan="6" class="kosong">Belum ada pesanan.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="kaki">
+          <span>Menampilkan 0 dari 0 Pesanan</span>
+          <span class="hal"><i>‹</i><i class="aktif">1</i><i>›</i></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="halaman" id="profil">
+      <h1>Profil Saya</h1>
+      <p class="sub">Kelola informasi profil dan keamanan akun Anda</p>
+
+      <div class="dua-kolom profil">
+        <div class="kartu">
+          <h2>Informasi Profil</h2>
+          <div class="profil-isi">
+            <div class="avatar">👤</div>
+            <div class="kolom">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" readonly>
+              <label for="email">Email</label>
+              <input type="text" id="email" readonly>
+              <label for="telp">No. Tlpon</label>
+              <input type="text" id="telp" readonly>
+              <label for="alamat">Alamat Lengkap</label>
+              <textarea id="alamat" rows="3" readonly></textarea>
+              <div class="dua">
+                <div>
+                  <label for="kelamin">Jenis Kelamin</label>
+                  <input type="text" id="kelamin" readonly>
+                </div>
+                <div>
+                  <label for="lahir">Tanggal Lahir</label>
+                  <input type="text" id="lahir" readonly>
+                </div>
+              </div>
+              <div class="kanan"><span class="tb-b">Simpan Perubahan</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="kartu aman">
+          <h2>Keamanan Akun</h2>
+          <p class="sub">Kelola password dan keamanan akun Anda</p>
+          <div class="butir"><span class="ik2">🔒</span><div><b>Ubah Password</b><p>Untuk menjaga keamanan akun, disarankan untuk mengubah password secara berkala</p><span class="chip">Ubah Password</span></div><i>›</i></div>
+          <div class="butir"><span class="ik2">🛡</span><div><b>Verifikasi Dua Langkah</b><p>Tambahkan lapisan keamanan ekstra pada akun Anda</p></div><span class="chip merah">Nonaktifkan</span></div>
+          <div class="butir"><span class="ik2">📋</span><div><b>Perangkat Terdaftar</b><p>Kelola perangkat yang memiliki akses ke akun Anda</p></div><i>›</i></div>
+        </div>
+      </div>
+
+      <div class="kartu info">
+        <h2>Informasi Akun</h2>
+        <div class="tiga">
+          <div><small>ID Pelanggan</small><b class="biru">-</b></div>
+          <div><small>Status Akun</small><b><span class="aktif-chip">Aktif</span></b></div>
+          <div><small>Total Pesanan</small><b>0 Pesanan</b></div>
+          <div><small>Bergabung Sejak</small><b>-</b></div>
+          <div><small>Terakhir Login</small><b>-</b></div>
+          <div><small>Total Pengeluaran</small><b>Rp 0</b></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footbar">Copyright © 2026 Tufon.com. All rights reserved</footer>
+</div>
+</body>
+</html>

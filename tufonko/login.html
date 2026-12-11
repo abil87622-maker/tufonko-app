@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login - TUFON.COM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main class="authwrap">
+  <div class="auth">
+    <a class="home" href="index.html">Home</a>
+    <h1>Selamat Datang</h1>
+    <div class="sub">TUFON.COM</div>
+    <form method="post" action="prosesLogin.php">
+      <div class="msg" id="gagal">Login Gagal. Email atau password salah.</div>
+            <div class="msg ok" id="berhasil">Pendaftaran berhasil, silakan login.</div>
+      <div class="msg" id="masuk">Silakan login terlebih dahulu.</div>
+      <div class="msg ok" id="keluar">Anda telah keluar.</div>
+      <div class="f"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="nama@contoh.com" required></div>
+      <div class="f"><label for="password">Password</label><input type="password" id="password" name="password" placeholder="••••••••" required></div>
+      <div class="lupa"><a href="https://wa.me/6281373029705" target="_blank" rel="noopener">Lupa password?</a></div>
+      <button class="big" type="submit">LOGIN</button>
+    </form>
+    <div class="atau">ATAU</div>
+    <a class="big" href="register.html">DAFTAR</a>
+  </div>
+</main>
+<footer class="footbar">Copyright © 2026 Tufon.com. All rights reserved</footer>
+</body>
+</html>
